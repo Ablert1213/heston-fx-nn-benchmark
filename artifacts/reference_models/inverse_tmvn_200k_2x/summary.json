@@ -1,0 +1,24 @@
+{
+  "mapping": "iv2param",
+  "market_eval_input_csv": "examples/fixtures/market_eval_public/market_eval_input_public.csv",
+  "market_eval_output_csv": "examples/fixtures/market_eval_public/market_eval_output_public.csv",
+  "market_eval_policy": "STRICT",
+  "n_samples": 262,
+  "mse_params": 0.003618187503889203,
+  "rmse_params": 0.06015137158776351,
+  "r2_params": 0.47407522797584534,
+  "mae_params": 0.028774309903383255,
+  "normalization_used": "zscore",
+  "train_tau_kept": [
+    0.333333333333,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+  ],
+  "notes": "Aggregate market-evaluation metrics from the retained inverse reference surrogate."
+}

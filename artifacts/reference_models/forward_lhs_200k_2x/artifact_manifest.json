@@ -1,0 +1,10 @@
+{
+  "artifact_name": "forward_lhs_200k_2x",
+  "mapping": "param2iv",
+  "source_run_dir": "mac_lhs_R1_200K_withCon_4M_5Y_2x_param2iv_param2iv_20260507-061512",
+  "public_model_path": "artifacts/reference_models/forward_lhs_200k_2x/models/DNN.pth",
+  "public_meta_path": "artifacts/reference_models/forward_lhs_200k_2x/models/model_meta.json",
+  "public_summary_path": "artifacts/reference_models/forward_lhs_200k_2x/summary.json",
+  "notes": "This checkpoint is the retained reference surrogate shipped with the public benchmark package.",
+  "source_run_label": "mac_lhs_R1_200K_withCon_4M_5Y_2x_param2iv_param2iv_20260507-061512"
+}

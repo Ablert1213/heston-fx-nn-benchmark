@@ -1,0 +1,62 @@
+{
+  "X_columns": [
+    "kappa",
+    "vbar",
+    "sigma",
+    "rho",
+    "v0"
+  ],
+  "Y_columns": [
+    "IV_tau_0.0833_delta_0.0500",
+    "IV_tau_0.0833_delta_0.1000",
+    "IV_tau_0.0833_delta_0.1500",
+    "IV_tau_0.0833_delta_0.2500",
+    "IV_tau_0.0833_delta_0.3500",
+    "IV_tau_0.0833_delta_0.5000",
+    "IV_tau_0.0833_delta_0.6500",
+    "IV_tau_0.0833_delta_0.7500",
+    "IV_tau_0.0833_delta_0.8500",
+    "IV_tau_0.0833_delta_0.9000",
+    "IV_tau_0.0833_delta_0.9500",
+    "IV_tau_0.1666_delta_0.0500",
+    "IV_tau_0.1666_delta_0.1000",
+    "IV_tau_0.1666_delta_0.1500",
+    "IV_tau_0.1666_delta_0.2500",
+    "IV_tau_0.1666_delta_0.3500",
+    "IV_tau_0.1666_delta_0.5000",
+    "IV_tau_0.1666_delta_0.6500",
+    "IV_tau_0.1666_delta_0.7500",
+    "IV_tau_0.1666_delta_0.8500",
+    "IV_tau_0.1666_delta_0.9000",
+    "IV_tau_0.1666_delta_0.9500",
+    "IV_tau_0.2500_delta_0.0500",
+    "IV_tau_0.2500_delta_0.1000",
+    "IV_tau_0.2500_delta_0.1500",
+    "IV_tau_0.2500_delta_0.2500",
+    "IV_tau_0.2500_delta_0.3500",
+    "IV_tau_0.2500_delta_0.5000",
+    "IV_tau_0.2500_delta_0.6500",
+    "IV_tau_0.2500_delta_0.7500",
+    "IV_tau_0.2500_delta_0.8500",
+    "IV_tau_0.2500_delta_0.9000",
+    "IV_tau_0.2500_delta_0.9500"
+  ],
+  "unique_tau": [
+    0.0833,
+    0.1666,
+    0.25
+  ],
+  "unique_delta": [
+    0.05,
+    0.1,
+    0.15,
+    0.25,
+    0.35,
+    0.5,
+    0.65,
+    0.75,
+    0.85,
+    0.9,
+    0.95
+  ]
+}

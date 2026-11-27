@@ -1,0 +1,154 @@
+{
+  "mode": "matlab_no",
+  "n_dates_total": 9,
+  "n_dates_success": 9,
+  "n_dates_failed": 0,
+  "timing": {
+    "calibration_total_seconds": 155.2330846666667,
+    "calibration_total_human": "2.6 mins",
+    "calibration_mean_seconds": 17.248120518518522,
+    "calibration_mean_human": "17.2 secs",
+    "seed_total_seconds": 0.0,
+    "seed_total_human": "0.0 secs",
+    "seed_mean_seconds": 0.0,
+    "seed_mean_human": "0.0 secs",
+    "rescue_total_seconds": 0.0,
+    "rescue_total_human": "0.0 secs",
+    "rescue_mean_seconds": 0.0,
+    "rescue_mean_human": "0.0 secs",
+    "total_time_seconds": 176.31872008321807,
+    "total_time_human": "2.9 mins"
+  },
+  "evaluation_selection": {
+    "requested_tokens": [],
+    "resolved_tau": [
+      0.333333333333,
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "resolved_labels": [
+      "4M",
+      "6M",
+      "9M",
+      "1Y",
+      "1.5Y",
+      "2Y",
+      "3Y",
+      "4Y",
+      "5Y"
+    ],
+    "full_tau": [
+      0.333333333333,
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "full_labels": [
+      "4M",
+      "6M",
+      "9M",
+      "1Y",
+      "1.5Y",
+      "2Y",
+      "3Y",
+      "4Y",
+      "5Y"
+    ],
+    "delta_put_axis": [
+      0.05,
+      0.1,
+      0.15,
+      0.25,
+      0.35,
+      0.5,
+      0.65,
+      0.75,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "full_quote_count": 99,
+    "selected_quote_count": 99
+  },
+  "iv_surface_fit_average_per_surface": {
+    "calibrated": {
+      "count": 99.0,
+      "mse": 6.950418587352032e-11,
+      "rmse": 7.788852668142702e-06,
+      "mae": 6.239865315135771e-06,
+      "mape": 0.0072156020467725535,
+      "r2": 0.9999992463822552,
+      "median_abs": 5.3975327424855065e-06,
+      "max_abs": 2.2800857820316613e-05,
+      "bias": 7.862165679375775e-09,
+      "n_surfaces": 9
+    }
+  },
+  "param_drift_average": {
+    "n_points": 9,
+    "n_increments": 8,
+    "per_parameter": {
+      "kappa": {
+        "std_daily_change": 0.30042612132713453,
+        "total_variation": 1.9286343192230717,
+        "mean_abs_daily_change": 0.24107928990288396,
+        "max_abs_daily_change": 0.5374871848665981
+      },
+      "vbar": {
+        "std_daily_change": 0.0008062977183249412,
+        "total_variation": 0.005692148510946602,
+        "mean_abs_daily_change": 0.0007115185638683253,
+        "max_abs_daily_change": 0.0011073976206708996
+      },
+      "sigma": {
+        "std_daily_change": 0.036870952909383845,
+        "total_variation": 0.22212962940755,
+        "mean_abs_daily_change": 0.02776620367594375,
+        "max_abs_daily_change": 0.07689157793812
+      },
+      "rho": {
+        "std_daily_change": 0.07894320952214398,
+        "total_variation": 0.489755882161666,
+        "mean_abs_daily_change": 0.06121948527020825,
+        "max_abs_daily_change": 0.13927035451816097
+      },
+      "v0": {
+        "std_daily_change": 0.0018928407233431603,
+        "total_variation": 0.0122253590653474,
+        "mean_abs_daily_change": 0.001528169883168425,
+        "max_abs_daily_change": 0.0028404020127895
+      }
+    },
+    "average_across_parameters": {
+      "std_daily_change": 0.0837878844400661,
+      "total_variation": 0.5316874676737164,
+      "mean_abs_daily_change": 0.06646093345921456,
+      "max_abs_daily_change": 0.15151938339126786
+    }
+  },
+  "rescue_tracking": {
+    "dates_with_matlab_explosion_first_pass": 0,
+    "dates_with_rescue_attempt": 0,
+    "dates_with_rescue_accepted": 0,
+    "dates_with_masked_rescue_attempt": 0,
+    "dates_with_full_unsafe_rescue_attempt": 0,
+    "total_rescue_attempt_count": 0,
+    "total_rescue_time_sec": 0.0,
+    "total_rescue_nfev": 0,
+    "dates_final_surface_safe": 0,
+    "dates_final_surface_unsafe": 9,
+    "first_pass_bad_quotes_total": 0,
+    "final_bad_quotes_total": 0
+  }
+}

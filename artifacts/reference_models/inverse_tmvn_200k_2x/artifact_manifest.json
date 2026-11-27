@@ -1,0 +1,10 @@
+{
+  "artifact_name": "inverse_tmvn_200k_2x",
+  "mapping": "iv2param",
+  "source_run_dir": "mac_tmvn_R1_200K_withCon_4M_5Y_2x_iv2param_iv2param_20260510-092919",
+  "public_model_path": "artifacts/reference_models/inverse_tmvn_200k_2x/models/DNN.pth",
+  "public_meta_path": "artifacts/reference_models/inverse_tmvn_200k_2x/models/model_meta.json",
+  "public_summary_path": "artifacts/reference_models/inverse_tmvn_200k_2x/summary.json",
+  "notes": "This checkpoint is the retained reference surrogate shipped with the public benchmark package.",
+  "source_run_label": "mac_tmvn_R1_200K_withCon_4M_5Y_2x_iv2param_iv2param_20260510-092919"
+}

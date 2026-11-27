@@ -1,0 +1,70 @@
+{
+  "reference_models": {
+    "forward": "artifacts/reference_models/forward_lhs_200k_2x",
+    "inverse": "artifacts/reference_models/inverse_tmvn_200k_2x"
+  },
+  "forward_inverse_results": {
+    "forward_market_eval": "artifacts/paper_results/forward_inverse/forward_lhs_200k_2x_market_eval_results.json",
+    "inverse_market_eval": "artifacts/paper_results/forward_inverse/inverse_tmvn_200k_2x_market_eval_results.json"
+  },
+  "workflow_summaries": {
+    "2024": [
+      "artifacts/paper_results/workflows/2024/numerical_sqp_summary_compact.json",
+      "artifacts/paper_results/workflows/2024/surrogate_sqp_summary_compact.json",
+      "artifacts/paper_results/workflows/2024/iv2_seed_surrogate_sqp_summary_compact.json",
+      "artifacts/paper_results/workflows/2024/direct_iv2param_summary_compact.json",
+      "artifacts/paper_results/workflows/2024/iv2_seed_numerical_sqp_summary_compact.json"
+    ],
+    "2025": [
+      "artifacts/paper_results/workflows/2025/numerical_sqp_summary_compact.json",
+      "artifacts/paper_results/workflows/2025/surrogate_sqp_summary_compact.json",
+      "artifacts/paper_results/workflows/2025/iv2_seed_surrogate_sqp_summary_compact.json",
+      "artifacts/paper_results/workflows/2025/iv2_seed_numerical_sqp_summary_compact.json",
+      "artifacts/paper_results/workflows/2025/direct_iv2param_summary_compact.json"
+    ]
+  },
+  "added_summary_provenance": {
+    "artifacts/paper_results/workflows/2024/iv2_seed_numerical_sqp_summary_compact.json": {
+      "source_run": "calibration_2024_common_iv2seed_num_sqp_benchmark_20260521-220213",
+      "source_file": "summary_compact.json",
+      "sha256": "57cafee1429bcc42855695a13490d0ab6fbfc122e1ecfe465228e20b711e4005",
+      "copied_without_modifying_results": true
+    },
+    "artifacts/paper_results/workflows/2025/direct_iv2param_summary_compact.json": {
+      "source_run": "calibration_2025_posRho_direct_iv2param",
+      "source_file": "summary_compact.json",
+      "sha256": "0cebe2b37edbcbce7ddfb2bf74a7f138b7e05511f2534528d162dc5afdcb0302",
+      "copied_without_modifying_results": true
+    },
+    "artifacts/paper_results/workflows/2025/expanded/lhs_ec_surrogate_sqp_summary_compact.json": {
+      "source_run": "calibration_2025_LHSEC200K_surrogate_sqp",
+      "source_file": "summary_compact.json",
+      "sha256": "f22c15a569b3dddea0c83a3817eface69d8c024cfbc3e532884e7ad554171c73",
+      "copied_without_modifying_results": true
+    },
+    "artifacts/paper_results/workflows/2025/expanded/lhs_ec_iv2_seed_surrogate_sqp_summary_compact.json": {
+      "source_run": "calibration_2025_LHSEC200K_iv2seed_surrogate_sqp",
+      "source_file": "summary_compact.json",
+      "sha256": "83dc9251ca13d538a88d3bd9f82a20e16a886f3907690c96e01b8be9e49ab81d",
+      "copied_without_modifying_results": true
+    },
+    "artifacts/paper_results/workflows/2025/expanded/lhs_es_surrogate_sqp_summary_compact.json": {
+      "source_run": "calibration_2025_LHSES200K_surrogate_sqp",
+      "source_file": "summary_compact.json",
+      "sha256": "7322f6d9036ec204a5b089f77f13738a0e8cb81a7ba225939e43df49ec1ef24e",
+      "copied_without_modifying_results": true
+    },
+    "artifacts/paper_results/workflows/2025/expanded/lhs_es_iv2_seed_surrogate_sqp_summary_compact.json": {
+      "source_run": "calibration_2025_LHSES200K_iv2seed_surrogate_sqp",
+      "source_file": "summary_compact.json",
+      "sha256": "77b84bfb067dcb437e05059b41f84213085182645173d2b007a31563266c2bcc",
+      "copied_without_modifying_results": true
+    }
+  },
+  "expanded_workflow_summaries": [
+    "artifacts/paper_results/workflows/2025/expanded/lhs_ec_surrogate_sqp_summary_compact.json",
+    "artifacts/paper_results/workflows/2025/expanded/lhs_ec_iv2_seed_surrogate_sqp_summary_compact.json",
+    "artifacts/paper_results/workflows/2025/expanded/lhs_es_surrogate_sqp_summary_compact.json",
+    "artifacts/paper_results/workflows/2025/expanded/lhs_es_iv2_seed_surrogate_sqp_summary_compact.json"
+  ]
+}

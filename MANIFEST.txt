@@ -1,0 +1,19 @@
+Research package contents
+=======================
+
+Python: src/heston_nn/, scripts/train_surrogate.py, scripts/calibrate_market_panel.py,
+scripts/training_loop.py, scripts/run_workflow_comparison.py,
+scripts/data/prepare_market_eval_panel.py,
+scripts/data/prepare_synthetic_dataset.py, scripts/validation/.
+MATLAB: matlab/ (pricer, Black IV helper, surface builders, calibrators, generator,
+price/IV diagnostic checker, runtime notes and fixture tests).
+Reference models: artifacts/reference_models/ (two state dictionaries and metadata).
+Historical summaries: artifacts/paper_results/ (original selected compact results).
+Examples: examples/fixtures/ and curated examples/toy_calibration_validation/.
+Documentation: README.md, docs/, manifests/, CITATION.cff, LICENSE.
+Installation: pyproject.toml, requirements.txt, MANIFEST.in.
+Tests and automation: tests/, .github/workflows/python-tests.yml.
+
+Use scripts/validation/check_package.py to check core files and documentation.
+Generated outputs, local IDE files, caches and raw workflow-run folders are
+kept outside the public source. No proprietary market data are included.

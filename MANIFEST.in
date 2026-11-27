@@ -1,0 +1,10 @@
+include LICENSE README.md CITATION.cff MANIFEST.txt requirements.txt
+recursive-include matlab *.m *.txt
+recursive-include docs *.md *.txt
+recursive-include scripts *.py
+recursive-include manifests *.md
+recursive-include examples *.md *.txt *.csv *.json *.npy *.png
+recursive-include artifacts *.md *.json *.pth
+recursive-include tests *.py
+prune examples/toy_calibration_validation/workflow_runs
+global-exclude .DS_Store *.pyc

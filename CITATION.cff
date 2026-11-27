@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it in your research."
+title: "Forward-Normalised Heston FX Neural Calibration Benchmark"
+type: software
+version: 0.3.0
+authors:
+  - family-names: Yin
+    given-names: Junyi
+    affiliation: University College London
+  - family-names: Phelan
+    given-names: Carolyn E.
+    affiliation: University College London
+  - family-names: Germano
+    given-names: Guido
+    affiliation: University College London
+license: MIT

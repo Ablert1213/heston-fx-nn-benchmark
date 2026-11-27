@@ -1,0 +1,26 @@
+{
+  "mapping": "param2iv",
+  "market_eval_input_csv": "examples/fixtures/market_eval_public/market_eval_input_public.csv",
+  "market_eval_output_csv": "examples/fixtures/market_eval_public/market_eval_output_public.csv",
+  "market_eval_policy": "INTERSECT",
+  "n_samples": 262,
+  "n_outputs_used": 99,
+  "mse": 1.4768336313863983e-06,
+  "rmse": 0.0012152504397803764,
+  "r2": 0.9121748805046082,
+  "mae": 0.0009428075863979757,
+  "mape": 1.2830095291137695,
+  "normalization_used": "zscore",
+  "iv_output_numeric_key_round_ndigits": 12,
+  "train_tau_kept": [
+    0.333333333333,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+  ]
+}

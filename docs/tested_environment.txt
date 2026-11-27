@@ -1,0 +1,28 @@
+Validation environment: 27 November 2026
+
+Python tests (including one-epoch toy training):
+Python 3.11.9
+macOS-26.7.3-arm64-arm-64bit
+numpy==2.4.6
+pandas==3.1.1
+torch==2.15.0
+matplotlib==3.11.2
+scikit-learn==1.9.1
+scipy==1.17.1
+shap==0.51.0
+
+MATLAB integration environment:
+Python 3.11.9
+macOS-26.7.3-arm64-arm-64bit
+numpy==2.4.1
+pandas==3.0.0
+torch==2.10.0
+matplotlib==3.10.8
+scikit-learn==1.8.0
+scipy==1.17.0
+shap==0.50.0
+MATLAB R2024a Update 7 (24.1.0.2837808); matching Python engine.
+
+Installation check: temporary editable installation using existing scientific
+dependencies and setuptools 80.3.1; no fresh dependency download was tested.
+These are validation environments, not the original model-training environment.

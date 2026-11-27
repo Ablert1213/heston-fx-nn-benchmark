@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heston-fx-nn-benchmark"
+version = "0.3.0"
+description = "Forward-normalised Heston FX neural training, calibration and synthetic-data generation"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  {name = "Junyi Yin", email = "junyi.yin.22@ucl.ac.uk"},
+  {name = "Carolyn E. Phelan", email = "carolyn.phelan.14@ucl.ac.uk"},
+  {name = "Guido Germano", email = "g.germano@ucl.ac.uk"},
+]
+dependencies = [
+  "numpy",
+  "pandas",
+  "torch",
+  "matplotlib",
+  "scikit-learn",
+  "scipy",
+  "shap",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+heston-train = "heston_nn.apps.train_surrogate:main"
+heston-calibrate = "heston_nn.apps.calibrate_market_panel:main"
